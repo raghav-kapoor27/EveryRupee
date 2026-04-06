@@ -95,7 +95,8 @@ export function AuthShell({ children }: { children: ReactNode }) {
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-sm">
-              <p className="text-sm font-semibold text-white">Transparent math</p>
+            <ShieldCheck className="h-5 w-5 text-primary" />
+              <p className="mt-3 text-sm font-semibold text-white">Transparent math</p>
               <p className="mt-1 text-sm leading-relaxed text-slate-400">
                 Calculators and flows stay auditable and reproducible.
               </p>
